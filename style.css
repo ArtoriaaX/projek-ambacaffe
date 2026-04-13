@@ -1,0 +1,305 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  color: #2f241f;
+  background:
+    radial-gradient(circle at top, rgba(255, 219, 172, 0.32), transparent 30%),
+    linear-gradient(180deg, #f6ede5 0%, #ecd8c2 100%);
+}
+
+a,
+button {
+  transition: all 220ms ease;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.5rem;
+  background: rgba(45, 28, 22, 0.82);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 14px 40px rgba(34, 20, 15, 0.18);
+}
+
+.brand {
+  margin: 0;
+  font-size: 1.55rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #fff7ed;
+}
+
+.brand::before {
+  content: "\2615";
+  margin-right: 0.55rem;
+}
+
+.nav-menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+}
+
+.nav-link {
+  padding: 0.65rem 1rem;
+  border-radius: 999px;
+  color: #fef3c7;
+  text-decoration: none;
+}
+
+.nav-link:hover,
+.nav-link.is-active {
+  color: #2f241f;
+  background: linear-gradient(135deg, #f8d191, #e6ab58);
+  box-shadow: 0 12px 28px rgba(230, 171, 88, 0.34);
+}
+
+.nav-link:active {
+  transform: scale(0.97) translateY(2px);
+}
+
+.hero {
+  min-height: min(56.25vw, 100vh);
+  display: flex;
+  align-items: center;
+  padding: 4rem 1.5rem;
+  background-image:
+    linear-gradient(90deg, rgba(27, 17, 13, 0.8) 0%, rgba(27, 17, 13, 0.42) 44%, rgba(27, 17, 13, 0.1) 100%),
+    url("img/ambacik.jpeg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+  background-color: #241612;
+}
+
+.hero-panel {
+  width: min(100%, 680px);
+  margin-right: auto;
+  padding: 2rem;
+  border-radius: 28px;
+  background: rgba(28, 18, 14, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #fff7ed;
+  box-shadow: 0 20px 50px rgba(18, 10, 8, 0.24);
+  animation: fadeUp 800ms ease;
+}
+
+.eyebrow {
+  display: inline-block;
+  margin-bottom: 1rem;
+  padding: 0.45rem 0.9rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  font-size: 0.82rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.hero-title {
+  margin: 0 0 1rem;
+  font-size: clamp(2.2rem, 5vw, 4.2rem);
+  line-height: 1.08;
+}
+
+.hero-copy {
+  margin: 0 0 1.5rem;
+  max-width: 34rem;
+  color: rgba(255, 247, 237, 0.82);
+}
+
+.hero-button {
+  padding: 0.9rem 1.5rem;
+  border: 0;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #f7d28b, #c98735);
+  color: #2f241f;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 14px 32px rgba(201, 135, 53, 0.34);
+}
+
+.hero-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 18px 36px rgba(201, 135, 53, 0.4);
+}
+
+.hero-button:active {
+  transform: translateY(1px) scale(0.98);
+}
+
+.search-section,
+.menu-section,
+.contact-section {
+  padding: 2.25rem 1.5rem 3rem;
+}
+
+.search-section {
+  display: flex;
+  justify-content: center;
+}
+
+.search-input {
+  width: min(100%, 560px);
+  padding: 0.95rem 1.15rem;
+  border: 1px solid rgba(100, 62, 42, 0.16);
+  border-radius: 18px;
+  background: rgba(255, 251, 247, 0.86);
+  box-shadow: 0 12px 30px rgba(74, 44, 31, 0.08);
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: rgba(180, 112, 46, 0.45);
+  box-shadow: 0 0 0 4px rgba(226, 178, 116, 0.2);
+}
+
+.section-title {
+  margin: 0 0 2rem;
+  text-align: center;
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  font-weight: 700;
+  color: #3c241b;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.25rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.menu-card {
+  padding: 1.4rem;
+  border-radius: 24px;
+  border: 1px solid rgba(108, 71, 48, 0.08);
+  background: linear-gradient(180deg, rgba(255, 250, 245, 0.96), rgba(246, 232, 215, 0.96));
+  box-shadow: 0 16px 40px rgba(84, 50, 34, 0.1);
+  cursor: pointer;
+}
+
+.menu-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(183, 120, 65, 0.26);
+  box-shadow: 0 22px 44px rgba(84, 50, 34, 0.16);
+}
+
+.menu-name {
+  margin: 0 0 0.45rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #38221a;
+}
+
+.menu-price {
+  margin: 0;
+  color: #925d38;
+  font-weight: 600;
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  background: rgba(20, 12, 9, 0.58);
+  backdrop-filter: blur(6px);
+}
+
+.hidden {
+  display: none;
+}
+
+.modal-card {
+  width: min(100%, 360px);
+  padding: 1.8rem;
+  border-radius: 24px;
+  background: #fff8f1;
+  text-align: center;
+  box-shadow: 0 24px 60px rgba(24, 14, 10, 0.28);
+  animation: modalPop 240ms ease;
+}
+
+.modal-title {
+  margin: 0;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #3d251c;
+}
+
+.modal-price {
+  margin-top: 0.65rem;
+  color: #8c5a36;
+  font-weight: 600;
+}
+
+.modal-button {
+  margin-top: 1.2rem;
+  padding: 0.75rem 1.1rem;
+  border: 0;
+  border-radius: 999px;
+  background: #8f4f35;
+  color: #fff;
+  cursor: pointer;
+}
+
+.contact-section {
+  text-align: center;
+  background: rgba(255, 249, 242, 0.76);
+  border-top: 1px solid rgba(108, 71, 48, 0.08);
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes modalPop {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@media (max-width: 768px) {
+  .site-header {
+    flex-direction: column;
+  }
+
+  .hero {
+    min-height: auto;
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+    background-position: center top;
+  }
+
+  .hero-panel {
+    margin: 0 auto;
+    text-align: center;
+  }
+}

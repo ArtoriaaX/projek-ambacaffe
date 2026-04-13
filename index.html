@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Amba Coffe</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1 class="brand">AMBACAFFE</h1>
+    <nav class="nav-menu">
+      <a href="#top" class="nav-link is-active">Home</a>
+      <a href="#menu" class="nav-link">Menu</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+  </header>
+
+  <section id="top" class="hero">
+    <div class="hero-panel">
+      <span class="eyebrow">Coffee, comfort, rodoktation</span>
+      <h2 class="hero-title">Ngopi Santai bareng amba loh ya</h2>
+      <p class="hero-copy">Tempat terbaik buat nongki cik dengan suasana coffee shop yang bersih dan bermuwani.</p>
+      <button onclick="scrollToMenu()" class="hero-button">Lihat Menu</button>
+    </div>
+  </section>
+
+  <section class="search-section">
+    <input id="search" type="text" placeholder="Cari menu..." class="search-input">
+  </section>
+
+  <section id="menu" class="menu-section">
+    <h2 class="section-title">Menu Kami</h2>
+    <div id="menuList" class="menu-grid"></div>
+  </section>
+
+  <div id="modal" class="modal hidden">
+    <div class="modal-card">
+      <h3 id="modalTitle" class="modal-title"></h3>
+      <p id="modalPrice" class="modal-price"></p>
+      <button onclick="closeModal()" class="modal-button">Close</button>
+    </div>
+  </div>
+
+  <section id="contact" class="contact-section">
+    <h2 class="section-title">Contact</h2>
+    <p>Jl.Fuad Sparta, Ngawi Selatan</p>
+    <p>0812-xxxx-xxxx</p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
